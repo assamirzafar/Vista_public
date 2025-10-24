@@ -13,7 +13,7 @@ from PIL import Image
 from patchify import patchify
 import torch
 import clip
-from tqdm.notebook import tqdm as tqdm
+from tqdm import tqdm
 
 logging.basicConfig(format='%(message)s',level=logging.INFO)
 
