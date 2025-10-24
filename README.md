@@ -173,7 +173,7 @@ if video_file.endswith(('.mp4', '.avi', '.mov', '.mkv', '.flv')):
 - [ ] Distributed processing with multiple workers
 
 ## Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
+AI Club
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for more details.
