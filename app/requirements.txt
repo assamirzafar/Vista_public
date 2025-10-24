@@ -1,0 +1,11 @@
+torch
+openai-clip
+opencv-python
+faiss-cpu
+redis
+pika
+numpy
+tqdm
+requests
+transformers
+Pillow
