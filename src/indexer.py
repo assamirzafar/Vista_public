@@ -7,7 +7,7 @@ from clip_index import ClipIndex
 from redis_utils import connect_redis, store_metadata
 from faiss_utils import add_vectors_to_faiss
 
-def main(video_folder):
+def main(video_path_or_folder):
     # Set up logging
     logging.basicConfig(level=logging.INFO)
 
@@ -20,10 +20,25 @@ def main(video_folder):
     # Initialize FAISS index (will be set after first video)
     faiss_index = None
 
-    # Process each video file in the specified folder
-    for video_file in os.listdir(video_folder):
-        if video_file.endswith(('.mp4', '.avi', '.mov')):  # Add more formats if needed
-            video_path = os.path.join(video_folder, video_file)
+    # Determine if input is a file or folder
+    video_files = []
+    if os.path.isfile(video_path_or_folder):
+        # Single video file
+        video_files.append((os.path.basename(video_path_or_folder), video_path_or_folder))
+        logging.info(f"Processing single video file: {video_path_or_folder}")
+    elif os.path.isdir(video_path_or_folder):
+        # Folder containing videos
+        for video_file in os.listdir(video_path_or_folder):
+            if video_file.endswith(('.mp4', '.avi', '.mov')):  # Add more formats if needed
+                video_path = os.path.join(video_path_or_folder, video_file)
+                video_files.append((video_file, video_path))
+        logging.info(f"Processing {len(video_files)} videos from folder: {video_path_or_folder}")
+    else:
+        logging.error(f"Invalid path: {video_path_or_folder}. Must be a video file or folder.")
+        return
+
+    # Process each video file
+    for video_file, video_path in video_files:
             logging.info(f"Indexing video: {video_path}")
 
             # Index the video
@@ -64,7 +79,7 @@ def main(video_folder):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Index videos for CLIP and store in FAISS and Redis.")
-    parser.add_argument('--video', type=str, default='videos', help='Path to the video folder')
+    parser.add_argument('--video', type=str, default='videos', help='Path to a video file or folder containing videos')
     args = parser.parse_args()
 
     main(args.video)
