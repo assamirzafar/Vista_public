@@ -43,7 +43,7 @@ Replace `<path_to_video_file>` with the path to the video file you wish to proce
 5. **Metadata Storage**: Relevant metadata, such as timestamps and coordinates, is stored in a Redis database.
 
 ## Contributing
-Contributions to the Video Indexer project are welcome. Please submit a pull request or open an issue for any enhancements or bug fixes.
+AI Club
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for more details.
