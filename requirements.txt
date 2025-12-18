@@ -1,0 +1,9 @@
+torch
+clip-by-openai
+faiss-cpu
+redis
+numpy
+Pillow
+opencv-python
+tqdm
+patchify
