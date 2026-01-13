@@ -4,13 +4,13 @@
 The Video Indexer project is a real-time video indexing pipeline that processes video streams by extracting frames, dividing them into smaller overlapping patches, and encoding them using OpenAI's CLIP model. The encoded vectors are stored in a FAISS database for high-speed similarity searches, while contextual metadata (camera ID, timestamps, frame coordinates) is stored in Redis. This dual-database approach enables efficient video search and retrieval: FAISS tells us **what** matches, while Redis tells us **where** and **when**.
 
 ## Features
-- 🎥 **Video Processing**: Extract frames from video files with configurable frequency
-- 🔲 **Patchify Strategy**: Break frames into smaller overlapping patches to detect small objects/events
-- 🧠 **CLIP Encoding**: Encode patches into 640-dimensional feature vectors using CLIP (RN50x4 model)
-- ⚡ **FAISS Integration**: Store and search vectors with lightning-fast similarity matching
-- 💾 **Redis Metadata Storage**: Store contextual information (path, timestamps, coordinates)
-- 📁 **Flexible Input**: Process single video files or entire folders
-- 🔄 **Persistent Storage**: Save FAISS index to disk for later retrieval
+- **Video Processing**: Extract frames from video files with configurable frequency
+- **Patchify Strategy**: Break frames into smaller overlapping patches to detect small objects/events
+- **CLIP Encoding**: Encode patches into 640-dimensional feature vectors using CLIP (RN50x4 model)
+- **FAISS Integration**: Store and search vectors with lightning-fast similarity matching
+- **Redis Metadata Storage**: Store contextual information (path, timestamps, coordinates)
+- **Flexible Input**: Process single video files or entire folders
+- **Persistent Storage**: Save FAISS index to disk for later retrieval
 
 ## Project Structure
 ```
