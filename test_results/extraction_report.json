@@ -1,0 +1,72 @@
+[
+  {
+    "video": "videos/VID_20251024_162522.mp4",
+    "timestamp": 5.171842636895269,
+    "confidence": "LOW",
+    "distance": 1.5942836999893188,
+    "frame_path": "test_results/VID_20251024_162522_t5.17s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162522.mp4",
+    "timestamp": 5.171842636895269,
+    "confidence": "LOW",
+    "distance": 1.6033573150634766,
+    "frame_path": "test_results/VID_20251024_162522_t5.17s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162522.mp4",
+    "timestamp": 5.171842636895269,
+    "confidence": "LOW",
+    "distance": 1.6056548357009888,
+    "frame_path": "test_results/VID_20251024_162522_t5.17s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162522.mp4",
+    "timestamp": 5.171842636895269,
+    "confidence": "LOW",
+    "distance": 1.6060394048690796,
+    "frame_path": "test_results/VID_20251024_162522_t5.17s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162522.mp4",
+    "timestamp": 5.171842636895269,
+    "confidence": "LOW",
+    "distance": 1.6068954467773438,
+    "frame_path": "test_results/VID_20251024_162522_t5.17s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162510.mp4",
+    "timestamp": 5.04483850129199,
+    "confidence": "LOW",
+    "distance": 1.5942836999893188,
+    "frame_path": "test_results/VID_20251024_162510_t5.04s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162510.mp4",
+    "timestamp": 5.04483850129199,
+    "confidence": "LOW",
+    "distance": 1.6033573150634766,
+    "frame_path": "test_results/VID_20251024_162510_t5.04s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162510.mp4",
+    "timestamp": 5.04483850129199,
+    "confidence": "LOW",
+    "distance": 1.6056548357009888,
+    "frame_path": "test_results/VID_20251024_162510_t5.04s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162510.mp4",
+    "timestamp": 5.04483850129199,
+    "confidence": "LOW",
+    "distance": 1.6060394048690796,
+    "frame_path": "test_results/VID_20251024_162510_t5.04s_LOW.jpg"
+  },
+  {
+    "video": "videos/VID_20251024_162510.mp4",
+    "timestamp": 5.04483850129199,
+    "confidence": "LOW",
+    "distance": 1.6068954467773438,
+    "frame_path": "test_results/VID_20251024_162510_t5.04s_LOW.jpg"
+  }
+]
