@@ -1,9 +1,11 @@
 torch
-clip-by-openai
+git+https://github.com/openai/CLIP.git
 faiss-cpu
 redis
 numpy
 Pillow
 opencv-python
 tqdm
-patchify
+ftfy
+regex
+matplotlib

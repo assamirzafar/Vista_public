@@ -13,7 +13,7 @@ class ClipIndex:
         self.patch_step = self.patch_size // 2
         self.device = 'cuda' if torch.cuda.is_available() else 'cpu'
         logging.info("Loading CLIP Model")
-        self.clip_model, self.clip_prep = clip.load('RN50x4', self.device, jit=False)
+        self.clip_model, self.clip_prep = clip.load('RN50', self.device, jit=False)
         self.index_features = np.array([])  # Initialize as an empty numpy array
         self.index_metadata = []
 
